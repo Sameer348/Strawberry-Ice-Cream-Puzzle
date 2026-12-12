@@ -65,5 +65,5 @@ test ran and its output was checked; nothing here claims store approval.
 ## Milestone 8: store material
 - [x] Store texts (`docs/STORE_LISTING.md`), listing summary (`store/README.md`)
 - [x] Privacy policy (`docs/privacy.html`, GitHub Pages)
-- [x] Screenshots: iPhone 6.9" (9), iPad 13" (9), Android phone (6), feature graphic, icons
+- [x] Screenshots: iPhone 6.9" (8), iPad 13" (8), Android phone (6), each also with captions in `store/screenshots_captioned/`; feature graphic, icons
 - [ ] Store submission (owner action; approval can't be known in advance)

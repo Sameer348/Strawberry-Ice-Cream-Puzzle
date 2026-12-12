@@ -31,6 +31,10 @@ known in advance.
 | `screenshots/ipad/` | 2064×2752 | iPad Pro 13-inch (M5) simulator | App Store iPad 13" |
 | `screenshots/android/` | 1080×2160 | Android emulator (API 35, Pixel 7 profile, cropped to 2:1) | Google Play phone |
 
+`screenshots_captioned/` has the same screenshots, same sizes, with a caption
+on top. Upload these to the stores. They are made from the raw captures with
+`python3 tools/make_captioned_screenshots.py`. Captions can be edited in that script.
+
 All screenshots are real captures of the app. None are mock-ups. The Android
 set was captured before a few small visual fixes (the chef's smile and the knife
 leaving after chopping), so a fresh capture from a release build would match
