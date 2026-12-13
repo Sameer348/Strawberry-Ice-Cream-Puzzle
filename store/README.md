@@ -17,7 +17,7 @@ known in advance.
 | Privacy policy URL | https://sameer348.github.io/Strawberry-Ice-Cream-Puzzle/privacy.html |
 | Support URL | https://github.com/Sameer348/Strawberry-Ice-Cream-Puzzle/issues |
 | Price | Free, no in-app purchases, no ads |
-| Bundle id / package | `com.qurat.strawberryicecream` |
+| Bundle id / package | iOS `com.libaasmahal.strawberryicecream` (Libaas Mahal team) · Android `com.qurat.strawberryicecream` |
 
 ## Icons
 - `icon/app_icon_1024.png`: App Store icon (1024×1024, no transparency)
